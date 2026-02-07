@@ -1,0 +1,53 @@
+---------- Ejercicio 1 : SumaPares--------------
+
+Funcion D <- SumaPares ( LIM )
+	//definir limite Como Entero
+	definir suma Como Entero
+	suma <- 0
+	para i <- 1 hasta LIM hacer 
+		si i mod 2 = 0 entonces 
+			suma <- suma +i
+		FinSi
+	FinPara
+	D <- SUMA
+Fin Funcion
+
+Algoritmo TOTALES
+	escribir "ingrese el limite superior de la suma:"
+	leer limite 
+	D <- SumaPares(LIMITE)
+	escribir "la suma de los numeros pares hasta el limite ", limite " es ",D 
+	
+FinAlgoritmo
+
+
+---------- Ejercicio 2 : Temperaturas--------------
+
+Funcion convertir_celsius_a_fahrenheit(temperatura_celsius)
+	Definir celsius Como Caracter
+		Definir temperatura_fahrenheit como Real
+		temperatura_fahrenheit <- (temperatura_celsius * 9/5) + 32
+		Escribir temperatura_celsius, " grados Celsius son equivalentes a ", temperatura_fahrenheit, " grados Fahrenheit."
+FinFuncion
+
+
+algoritmo convertir
+Leer temperatura_celsius
+convertir_celsius_a_fahrenheit(temperatura_celsius)
+FinAlgoritmo
+
+---------- Ejercicio 3 : Area Circulo--------------
+
+Funcion area_circulo(dato)
+	definir radio como real
+	radio <- dato
+		Definir area como Real
+		area <- 3.14159 * (radio ^ 2)
+		Escribir "El área del círculo es: ", area
+FinFuncion
+
+algoritmo total
+Escribir "Ingrese el radio del círculo: "
+Leer dato
+area_circulo(dato)
+FinAlgoritmo

@@ -1,0 +1,16 @@
+{
+  "alumnos": [
+    {
+      "id": 1,
+      "nombre": "Juan Perez",
+      "edad": 22,
+      "correo": "juan@email.com"
+    },
+    {
+      "id": 2,
+      "nombre": "Maria Lopez",
+      "edad": 25,
+      "correo": "maria@email.com"
+    }
+  ]
+}
